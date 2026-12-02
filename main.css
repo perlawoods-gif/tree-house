@@ -104,8 +104,8 @@ img {
 .dirt {
     background: linear-gradient(180deg, #632903 10%, #990000 19%, #ff0000 31%, #ff7300 42%, #ffdd04 53%, #ffffff 65%, #b3feff 76%, #0062ff 86%, #5900ff 94%, #000000 100%);
     height: 9300px;
+    display: flex;
     justify-content: center;
-    align-items: center;
     
 }
 
