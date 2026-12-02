@@ -18,6 +18,9 @@ img {
     height: 400px;
     width: 400px;
     border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .sky {
@@ -28,7 +31,14 @@ img {
     align-items: center;
     flex-direction: column;
 }
-
+.sun a {
+    color: white;
+    font-weight: 100;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 30px;
+    letter-spacing: 2px;
+    -webkit-text-stroke: 2px black;
+}
 
 .clickable-wrapper {
     background-size: cover;
@@ -116,4 +126,90 @@ img {
     font-size: 30px;
     letter-spacing: 2px;
     -webkit-text-stroke: 2px black;
+}
+
+
+.clickable-wrapper {
+    position: relative;
+}
+
+
+.flower {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    width: 75px;
+    height: 75px;
+    z-index: 5;
+}
+
+
+.petal {
+    position: absolute;
+    width: 28px;
+    height: 48px;
+    background-color: #3bb5e8;
+    border: 2px solid #164b63;
+    border-radius: 50%;
+    left: 23px;
+    top: 2px;
+    transform-origin: 14px 35px;
+}
+
+.petal1 {
+    transform: rotate(0deg);
+}
+
+.petal2 {
+    transform: rotate(45deg);
+}
+
+.petal3 {
+    transform: rotate(90deg);
+}
+
+.petal4 {
+    transform: rotate(135deg);
+}
+
+.petal5 {
+    transform: rotate(180deg);
+}
+
+.petal6 {
+    transform: rotate(225deg);
+}
+
+.petal7 {
+    transform: rotate(270deg);
+}
+
+.petal8 {
+    transform: rotate(315deg);
+}
+
+
+.flower-center {
+    position: absolute;
+    width: 38px;
+    height: 38px;
+    background-color: #ffb52e;
+    border: 2px solid #8a5a00;
+    border-radius: 50%;
+    left: 18px;
+    top: 18px;
+    z-index: 2;
+}
+
+.flower-link {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    width: 75px;
+    height: 75px;
+    z-index: 10;
+}
+
+.flower-link:hover {
+    transform: scale(1.1);
 }
