@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>A Little Question</title>
+
+  <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+  <main class="garden">
+
+    <h1 class="heading">a little question</h1>
+
+    <button
+      class="flower-button"
+      aria-label="Pick a flower petal"
+      onclick="pickPetal()"
+    >
+      <div class="flower-art" aria-hidden="true">
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+
+        <div class="center"></div>
+      </div>
+    </button>
+
+    <div class="message" aria-live="polite">
+      they love me...
+    </div>
+
+    <p class="hint">click the flower</p>
+
+  </main>
+
+  <script>
+    const petals = document.querySelectorAll(".petal");
+    const message = document.querySelector(".message");
+    const flower = document.querySelector(".flower-button");
+
+    let picks = 0;
+
+    function pickPetal() {
+      console.log("The flower was clicked!");
+
+      if (picks >= petals.length) {
+        for (let i = 0; i < petals.length; i++) {
+          petals[i].classList.remove("gone");
+        }
+
+        picks = 0;
+        message.textContent = "they love me...";
+        flower.setAttribute("aria-label", "Pick a flower petal");
+
+        return;
+      }
+
+      petals[picks].classList.add("gone");
+
+      picks++;
+
+      if (picks % 2 === 1) {
+        message.textContent = "they love me not.";
+      } else {
+        message.textContent = "they love me.";
+      }
+
+      if (picks === petals.length) {
+        flower.setAttribute("aria-label", "Start again");
+      }
+    }
+  </script>
+
+</body>
+</html>
